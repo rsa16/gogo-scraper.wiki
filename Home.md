@@ -25,11 +25,15 @@ if __name__ == "__main__":
 
 ```
 As it's commented this should be fairly obvious but I'll explain anyway.
-* `scraper = AnimeScraper()`. In this line, I am initializing the scraper. You have to initalize the scraper, or otherwise, and of course this should be obvious, you can't call any methods from the API class.
+* `scraper = AnimeScraper()`. In this line, I am initializing the scraper. You have to initialize the scraper, or otherwise, and of course, this should be obvious, you can't call any methods from the API class.
 
-* `search_results = scraper.get_search_results("Naruto")` In this line I demonstrate calling an API method. get_search_results takes two parameters, the first required, the second optional. The first parameter is the name of the anime to search for. This is of course required. The second parameter is mainly used internally within the API, which name is 'unformatted'. What it will do is give you the raw html line which has the title in it, instead of extracting the title from it. This parameter isn't very useful on it's own.
+* `search_results = scraper.get_search_results("Naruto")` In this line, I demonstrate calling an API method. get_search_results takes two parameters, the first required, the second optional. The first parameter is the name of the anime to search for. This is of course required. The second parameter is mainly used internally within the API, which name is 'unformatted'. What it will do is give you the raw HTML line which has the title in it, instead of extracting the title from it. This parameter isn't very useful on its own.
 
-* `print("Search Results:\n---------------------------------")...` The next few lines is just formatting the list of results and listing each on its own, which should be obvious.
+* `print("Search Results:\n---------------------------------")...` The next few lines are just formatting the list of results and listing each on its own, which should be obvious.
+
+That was a short example. For more documentation on Module Mode check out the module mode page in the wiki.
+
+
  
 
 
