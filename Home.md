@@ -1,4 +1,7 @@
 This is short documentation demonstrating API use. There are two ways to use this API. As I like to call it, modes. But by all means, please don't use the API for any bad purposes. Also, this is a hobby project, and will most likely not fit your needs. I will continue to maintain it when needed but don't expect full maintenance every time an issue arises. 
 
-### MODULE MODE
-If you are writing your program in python, copy the contents of
+## MODULE MODE
+Module Mode is for python users only. If you are writing your program in python, copy the contents of 'anime_scraper.py' into your directory. I don't have it on PyPI yet, and will likely post it soon, but for now please use this method.
+
+Now you can access it as a module.
+
