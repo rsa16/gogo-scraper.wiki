@@ -5,3 +5,5 @@ Module Mode is for python users only. If you are writing your program in python,
 
 Now you can access it as a module.
 
+### Usage
+
