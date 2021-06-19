@@ -1,1 +1,3 @@
-# Welcome to the gogo-scraper wiki!
+# GogoScraper WIKI
+
+Short documentation.
