@@ -8,6 +8,14 @@ Now you can access it as a module.
 ### Usage
 A short example demonstrating module use.
 ```python
-from anime_scraper import AnimeScraper
+from anime_scraper import *
+
+if __name__ == "__main__":
+    scraper = AnimeScraper()
+    search_results = scraper.get_search_results("Naruto")
+    print("Search Results:\n---------------------------------")
+    for result in search_results:
+        print(result)
+
 ```
 
