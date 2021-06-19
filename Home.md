@@ -6,4 +6,8 @@ Module Mode is for python users only. If you are writing your program in python,
 Now you can access it as a module.
 
 ### Usage
+A short example demonstrating module use.
+`
+from anime_scraper import AnimeScraper
+`
 
