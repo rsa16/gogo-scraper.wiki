@@ -23,6 +23,7 @@ if __name__ == "__main__":
         print(result)
 
 ```
-As it's commented this should be fairly obvious but I'll explain anyways.
+As it's commented this should be fairly obvious but I'll explain anyway.
+* 
 
 
