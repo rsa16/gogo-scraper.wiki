@@ -11,8 +11,13 @@ A short example demonstrating module use.
 from anime_scraper import *
 
 if __name__ == "__main__":
+    # Init scraper
     scraper = AnimeScraper()
+
+    # Call search method
     search_results = scraper.get_search_results("Naruto")
+
+    # Print out results in a nicely formatted string
     print("Search Results:\n---------------------------------")
     for result in search_results:
         print(result)
