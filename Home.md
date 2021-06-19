@@ -52,6 +52,8 @@ for result in response['results']:
 
 ```
 
+For more documentation visit the RESTful mode page.
+
 
 
 
